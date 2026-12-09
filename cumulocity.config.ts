@@ -90,7 +90,10 @@ export default {
     ],
     remotes: {
       [`c8y-timeseries-migration-plugin@${stableTagBasedOnWebSDKVersion}`]: ['TimeseriesModule'],
-      [`ai-plugins@${stableTagBasedOnWebSDKVersion}`]: ['AiManagerModule'],
+      [`ai-plugins@${stableTagBasedOnWebSDKVersion}`]: [
+        'AiManagerModule',
+        'assistantAgentProviders',
+      ],
       [`offloading-settings-plugin@${stableTagBasedOnWebSDKVersion}`]: [
         'pluginProvidersForSettings',
       ],
