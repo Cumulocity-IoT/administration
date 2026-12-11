@@ -25,6 +25,13 @@ export default {
     upgrade: true,
     exports: [
       {
+        module: 'applicationSettingsProviders',
+        name: gettext('Application settings'),
+        path: '@c8y/ngx-components/administration-application-settings',
+        description: gettext('Allows to manage application settings.'),
+        scope: 'self',
+      },
+      {
         module: 'BaseBrandingModule',
         name: gettext('Branding base editor'),
         path: '@c8y/ngx-components/branding/base-branding',
