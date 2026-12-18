@@ -94,6 +94,13 @@ export default {
         description: gettext('Allows to manage user application access.'),
         scope: 'self',
       },
+      {
+        name: gettext('Application configuration'),
+        module: 'applicationConfigurationProviders',
+        path: '@c8y/ngx-components/application-configuration',
+        description: gettext('Allows to manage application configurations.'),
+        scope: 'self',
+      },
     ],
     remotes: {
       [`c8y-timeseries-migration-plugin@${stableTagBasedOnWebSDKVersion}`]: ['TimeseriesModule'],
