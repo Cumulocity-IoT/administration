@@ -101,6 +101,15 @@ export default {
         description: gettext('Allows to manage application configurations.'),
         scope: 'self',
       },
+      {
+        name: gettext('Tenant contacts'),
+        module: 'tenantContactsProviders',
+        path: '@c8y/ngx-components/tenant-contacts',
+        description: gettext(
+          'Allows to manage whom to contact about billing, operations, security and data protection.',
+        ),
+        scope: 'self',
+      },
     ],
     remotes: {
       [`c8y-timeseries-migration-plugin@${stableTagBasedOnWebSDKVersion}`]: ['TimeseriesModule'],
