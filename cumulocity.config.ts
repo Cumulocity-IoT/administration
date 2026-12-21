@@ -110,6 +110,13 @@ export default {
         ),
         scope: 'self',
       },
+      {
+        name: gettext('Microservice restricted roles'),
+        module: 'restrictedRolesProviders',
+        path: '@c8y/ngx-components/restricted-roles',
+        description: gettext('Allows to restrict the roles that microservices may require.'),
+        scope: 'self',
+      },
     ],
     remotes: {
       [`c8y-timeseries-migration-plugin@${stableTagBasedOnWebSDKVersion}`]: ['TimeseriesModule'],
